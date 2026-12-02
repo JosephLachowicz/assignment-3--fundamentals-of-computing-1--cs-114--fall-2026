@@ -22,7 +22,12 @@ public class Matrix {
 
     for (int row = 0; row < size; row++) {
       for (int col = 0; col < size; col++) {
-        System.out.print(matrix[row][col] + "\t");
+
+        if (row + col == size - 1) {
+          System.out.print("\u001B[33m" + matrix[row][col] + "\u001B[0m\t");
+        } else {
+          System.out.print(matrix[row][col] + "\t");
+        }
       }
       System.out.println();
     }
